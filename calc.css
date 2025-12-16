@@ -1,0 +1,99 @@
+* {
+    box-sizing: border-box;
+}
+
+#mainBox{
+    position: relative;
+    margin: auto;
+    margin-top: 10%;
+
+    display: flex;
+    flex-direction: column;
+
+    border: 2px solid black;
+    border-radius: 15px;
+    box-shadow: 5px 5px 10px rgb(116, 116, 116);
+    
+    height: 420px;
+    width: 430px;
+
+    background-color: rgb(45, 45, 45);
+}
+
+#buttonsPanel {
+    background-color: rgb(63, 63, 63);
+    display: flex;
+    margin: auto;
+    width: 95%;
+    height: 320px;
+}
+
+#numbersBox{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 15px 15px;
+    gap: 15px 25px;
+    width: 80%;
+}
+
+#operatorsBox{
+    display: flex;
+    flex-wrap: wrap;
+    width: 80px;
+    padding: 10px;
+    
+    border-left: 3px dashed;
+    border-color: rgb(45, 45, 45);
+    
+}
+
+input {
+    width: 80%;
+
+
+    display: block;
+    margin: auto;
+    margin-top: 10px;
+
+    text-align: center;
+    font-size: 2em;
+
+    border: none;
+    outline: none;
+
+    background-color: rgb(45, 45, 45);
+    color: white;
+}
+
+button {
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    height: 50px;
+    border-radius: 100px;
+}
+
+.number{
+    width: 78px;
+}
+
+.number:hover{
+    background-color: rgb(183, 222, 255);
+}
+
+.number:active{
+    background-color: rgb(117, 181, 234);
+}
+
+.operator {
+    background-color: rgb(249, 170, 0);
+    width: 60px;
+}
+
+.operator:hover{
+    background-color: rgb(244, 110, 0);
+}
+
+.operator:active{
+    background-color: rgb(255, 89, 0);
+}

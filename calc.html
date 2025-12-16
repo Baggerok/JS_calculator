@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My calc</title>
+    <link rel="stylesheet" href="calc.css">
+</head>
+
+<body>
+    <!-- main body -->
+    <div id="mainBox">  
+        <!-- text bar -->
+        <div>
+            <input id = "textField" type="text" maxlength="18">
+            <hr>
+        </div>
+        <!-- all buttons -->
+        <div id="buttonsPanel">
+            <!-- numbers -->
+            <div id="numbersBox">
+                <button class="number">1</button>
+                <button class="number">2</button>
+                <button class="number">3</button>
+                <button class="number">4</button>
+                <button class="number">5</button>
+                <button class="number">6</button>
+                <button class="number">7</button>
+                <button class="number">8</button>
+                <button class="number">9</button>
+                <button class="number">0</button>
+                <button class="number" >.</button>
+                <button onclick="ClearAll()" class="number" >C</button>
+            </div>
+
+            <!-- operators -->
+            <div id="operatorsBox">
+                <button class="operator" >+</button>
+                <button class="operator" >-</button>
+                <button class="operator" >/</button>
+                <button class="operator" >*</button>
+                <button onclick="Calculate()" id="equals" class="operator" >=</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="calc.js"></script>
+</body>
+
+</html>
